@@ -1,3 +1,4 @@
 Introduction
 ++++++++++++
-.. include:: README.rst
+
+.. include:: intro.rst
